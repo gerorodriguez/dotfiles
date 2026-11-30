@@ -41,6 +41,8 @@ Si el destino tiene `.env` o `node_modules`, `--adopt` los mueve adentro del rep
 
 Los skills de `~/.agents/skills` que Claude ya tiene como symlink se recrean desde `claude/agent-skill-links.txt`. No se copian dos veces.
 
+Los skills que Cursor comparte con Claude salen de `claude/skills`. `cursor/skill-links.txt` lista los nombres y `cursor/install.sh` crea el symlink. Editar `~/.cursor/skills/<nombre>` edita la copia de Claude.
+
 ## Que no entra
 
 - Credenciales: `~/.claude/.credentials.json`, `~/.grok/auth.json`, `~/.config/gh/hosts.yml`, el header `Authorization` de Render en `~/.cursor/mcp.json`. Hay una plantilla sin ese header en `cursor/mcp.example.json`.
@@ -59,3 +61,5 @@ Los skills de `~/.agents/skills` que Claude ya tiene como symlink se recrean des
 ## Cursor
 
 `~/.cursor/mcp.json` se deja como esta en esta maquina. Para una maquina nueva, partir de `cursor/mcp.example.json` y completar el header de Render ahi, fuera del repo.
+
+Cursor no tiene skills propios. Los 22 que usa viven en `claude/skills`.

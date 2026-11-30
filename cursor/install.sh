@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
-# cli-config, rules, agents y skills propios.
+# cli-config, rules y agents.
+# Los skills salen de claude/skills: una sola copia. La lista esta en
+# skill-links.txt.
 # mcp.json no se linkea: el archivo vivo tiene el header de Render.
 # hooks.json lo reescribe Orca.
 set -euo pipefail
@@ -13,7 +15,7 @@ link cursor/rules "$HOME/.cursor/rules"
 link cursor/agents "$HOME/.cursor/agents"
 
 ensure_dir "$HOME/.cursor/skills"
-for skill in "$DOTFILES/cursor/skills"/*; do
-  [ -e "$skill" ] || continue
-  link "$skill" "$HOME/.cursor/skills/$(basename "$skill")"
-done
+while IFS= read -r name; do
+  [ -z "$name" ] && continue
+  link "$DOTFILES/claude/skills/$name" "$HOME/.cursor/skills/$name"
+done < "$DOTFILES/cursor/skill-links.txt"
