@@ -1,0 +1,35 @@
+[user]
+	email = geronimo.rodriguez@lbo.com.ar
+	name = Geronimo
+[alias]
+	deploy-beta = "!f() { \
+  TARGET=\"${1:-beta-release}\"; \
+  CURRENT=$(git branch --show-current); \
+  if [ -z \"$CURRENT\" ]; then \
+    echo \"ERROR: No estas en ninguna rama.\"; \
+    return 1; \
+  fi; \
+  if [ \"$CURRENT\" = \"$TARGET\" ]; then \
+    echo \"ERROR: Ya estas en $TARGET.\"; \
+    return 1; \
+  fi; \
+  echo \"== Pusheando $CURRENT a origin...\"; \
+  git push origin \"$CURRENT\" || { echo \"ERROR: Fallo el push de $CURRENT.\"; return 1; }; \
+  echo \"== Cambiando a $TARGET...\"; \
+  git checkout \"$TARGET\" || { echo \"ERROR: No se pudo cambiar a $TARGET.\"; return 1; }; \
+  echo \"== Pulleando $TARGET...\"; \
+  git pull origin \"$TARGET\" || { echo \"ERROR: Fallo el pull de $TARGET.\"; git checkout \"$CURRENT\"; return 1; }; \
+  echo \"== Mergeando $CURRENT en $TARGET...\"; \
+  git merge \"$CURRENT\" --no-edit || { echo \"ERROR: Conflictos en el merge. Resolvelos y commitea, o ejecuta git merge --abort.\"; return 1; }; \
+  echo \"== Pusheando $TARGET a origin...\"; \
+  git push origin \"$TARGET\" || { echo \"ERROR: Fallo el push de $TARGET.\"; return 1; }; \
+  echo \"== Volviendo a $CURRENT...\"; \
+  git checkout \"$CURRENT\"; \
+  echo \"== Listo! $CURRENT fue mergeado en $TARGET y pusheado.\"; \
+}; f"
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential

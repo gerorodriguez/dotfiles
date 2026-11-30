@@ -1,0 +1,185 @@
+{
+  "version": 3,
+  "skills": {
+    "implement-design": {
+      "source": "figma/mcp-server-guide",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/figma/mcp-server-guide.git",
+      "skillPath": "skills/implement-design/SKILL.md",
+      "skillFolderHash": "d067a8156ba4f4a28f6fc44904c2adebc2bb5920",
+      "installedAt": "2026-02-19T14:24:06.789Z",
+      "updatedAt": "2026-02-19T14:24:06.789Z"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "c2f31172b6f256272305a5e6e7228b258446899f",
+      "installedAt": "2026-02-19T14:24:10.645Z",
+      "updatedAt": "2026-02-19T14:24:10.645Z"
+    },
+    "bcra-central-deudores": {
+      "source": "ferminrp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ferminrp/agent-skills.git",
+      "skillPath": "skills/bcra-central-deudores/SKILL.md",
+      "skillFolderHash": "28b8a46faf2fc7e8ece521079d2edee68422f937",
+      "installedAt": "2026-02-23T18:12:54.149Z",
+      "updatedAt": "2026-02-23T18:12:54.149Z"
+    },
+    "cafci-fondos-comunes-argentina": {
+      "source": "ferminrp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ferminrp/agent-skills.git",
+      "skillPath": "skills/cafci-fondos-comunes-argentina/SKILL.md",
+      "skillFolderHash": "e5092e7314ebc6ec0ae8a425a114c6a895dce6b5",
+      "installedAt": "2026-02-23T18:12:54.202Z",
+      "updatedAt": "2026-02-23T18:12:54.202Z"
+    },
+    "cloudflare-workers-url-shortner": {
+      "source": "ferminrp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ferminrp/agent-skills.git",
+      "skillPath": "skills/cloudflare-workers-url-shortner/SKILL.md",
+      "skillFolderHash": "2a6311941e7ddf3e2f7da41ff0739c134a40ec06",
+      "installedAt": "2026-02-23T18:12:54.260Z",
+      "updatedAt": "2026-02-23T18:12:54.260Z"
+    },
+    "cotizacion-dolar-argentina": {
+      "source": "ferminrp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ferminrp/agent-skills.git",
+      "skillPath": "skills/cotizacion-dolar-argentina/SKILL.md",
+      "skillFolderHash": "87cb825fb14fef53235bdaec731d7494a2ee40cf",
+      "installedAt": "2026-02-23T18:12:54.321Z",
+      "updatedAt": "2026-02-23T18:12:54.321Z"
+    },
+    "cotizaciones-pix-comparapix": {
+      "source": "ferminrp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ferminrp/agent-skills.git",
+      "skillPath": "skills/cotizaciones-pix-comparapix/SKILL.md",
+      "skillFolderHash": "741466bf1573a1ff7b1d85ff2c91ded6ac8e257f",
+      "installedAt": "2026-02-23T18:12:54.386Z",
+      "updatedAt": "2026-02-23T18:12:54.386Z"
+    },
+    "crypto-prices-criptoya": {
+      "source": "ferminrp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ferminrp/agent-skills.git",
+      "skillPath": "skills/crypto-prices-criptoya/SKILL.md",
+      "skillFolderHash": "d96ba8a44343fb102b23d297f6e4870faea6036f",
+      "installedAt": "2026-02-23T18:12:54.445Z",
+      "updatedAt": "2026-02-23T18:12:54.445Z"
+    },
+    "data912-market-data": {
+      "source": "ferminrp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ferminrp/agent-skills.git",
+      "skillPath": "skills/data912-market-data/SKILL.md",
+      "skillFolderHash": "a2809bfe385fbdeb1800789ca31dc656dc4ee076",
+      "installedAt": "2026-02-23T18:12:54.505Z",
+      "updatedAt": "2026-02-23T18:12:54.505Z"
+    },
+    "dub-links-api": {
+      "source": "ferminrp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ferminrp/agent-skills.git",
+      "skillPath": "skills/dub-links-api/SKILL.md",
+      "skillFolderHash": "b24c0ea75195041fd981485437778522093fbb11",
+      "installedAt": "2026-02-23T18:12:54.673Z",
+      "updatedAt": "2026-02-23T18:12:54.673Z"
+    },
+    "inflacion-argentina-ipc": {
+      "source": "ferminrp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ferminrp/agent-skills.git",
+      "skillPath": "skills/inflacion-argentina-ipc/SKILL.md",
+      "skillFolderHash": "17d07732e0ed317261de372c812419b214afb67e",
+      "installedAt": "2026-02-23T18:12:54.828Z",
+      "updatedAt": "2026-02-23T18:12:54.828Z"
+    },
+    "mapcn": {
+      "source": "ferminrp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ferminrp/agent-skills.git",
+      "skillPath": "skills/mapcn/SKILL.md",
+      "skillFolderHash": "ee333e6019ef3346a7ebe009119bc463235c307f",
+      "installedAt": "2026-02-23T18:12:54.936Z",
+      "updatedAt": "2026-02-23T18:12:54.936Z"
+    },
+    "riesgo-pais-argentina": {
+      "source": "ferminrp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ferminrp/agent-skills.git",
+      "skillPath": "skills/riesgo-pais-argentina/SKILL.md",
+      "skillFolderHash": "ac9a4040317e927058c37ac4fe6c24bd48df9c93",
+      "installedAt": "2026-02-23T18:12:55.012Z",
+      "updatedAt": "2026-02-23T18:12:55.012Z"
+    },
+    "travel-promos-argentina": {
+      "source": "ferminrp/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ferminrp/agent-skills.git",
+      "skillPath": "skills/travel-promos-argentina/SKILL.md",
+      "skillFolderHash": "c46e9c06bfffed6849fd97d835160ba980fd1dce",
+      "installedAt": "2026-02-23T18:12:55.074Z",
+      "updatedAt": "2026-02-23T18:12:55.074Z"
+    },
+    "n8n-mcp-tools-expert": {
+      "source": "czlonkowski/n8n-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/czlonkowski/n8n-skills.git",
+      "skillPath": "skills/n8n-mcp-tools-expert/SKILL.md",
+      "skillFolderHash": "33ebe775f74a55834dd662d7220a3ddb69df66ef",
+      "installedAt": "2026-03-30T12:21:02.263Z",
+      "updatedAt": "2026-03-30T12:21:02.263Z"
+    },
+    "n8n-code-javascript": {
+      "source": "czlonkowski/n8n-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/czlonkowski/n8n-skills.git",
+      "skillPath": "skills/n8n-code-javascript/SKILL.md",
+      "skillFolderHash": "09f060342347dc56f3e61fe5113e9b4d2a8db622",
+      "installedAt": "2026-03-30T12:21:42.552Z",
+      "updatedAt": "2026-03-30T12:21:42.552Z"
+    },
+    "orca-cli": {
+      "source": "stablyai/orca",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/stablyai/orca.git",
+      "skillPath": "skills/orca-cli/SKILL.md",
+      "skillFolderHash": "97f6596bb43a56c6e81246f077c35144c9025343",
+      "installedAt": "2026-08-05T19:45:08.248Z",
+      "updatedAt": "2026-08-05T19:45:08.248Z"
+    },
+    "orchestration": {
+      "source": "stablyai/orca",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/stablyai/orca.git",
+      "skillPath": "skills/orchestration/SKILL.md",
+      "skillFolderHash": "9aa26fde93c0592e5983cdca1ccd33b402802255",
+      "installedAt": "2026-08-05T19:45:08.255Z",
+      "updatedAt": "2026-08-05T19:45:08.255Z"
+    }
+  },
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "antigravity",
+    "antigravity-cli",
+    "cline",
+    "codex",
+    "cursor",
+    "deepagents",
+    "gemini-cli",
+    "github-copilot",
+    "kimi-code-cli",
+    "opencode",
+    "warp",
+    "zed"
+  ]
+}

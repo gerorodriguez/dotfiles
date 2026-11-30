@@ -1,0 +1,9 @@
+.env
+**/.env
+**/.env.local
+node_modules/
+*.pem
+*.key
+auth.json
+.credentials.json
+hosts.yml

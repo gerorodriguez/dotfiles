@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "Railway": {
+      "args": [
+        "-y",
+        "@railway/mcp-server"
+      ],
+      "command": "npx",
+      "env": {}
+    },
+    "context7": {
+      "args": [
+        "-y",
+        "--package=@upstash/context7-mcp@2.2.5",
+        "--",
+        "context7-mcp"
+      ],
+      "command": "npx"
+    },
+    "engram": {
+      "args": [
+        "mcp",
+        "--tools=agent"
+      ],
+      "command": "/home/gero/.local/bin/engram"
+    },
+    "gitlab-mcp-code-review": {
+      "args": [
+        "/home/gero/proyects/gitlab-mcp/server.py",
+        "--transport",
+        "stdio"
+      ],
+      "command": "/home/gero/proyects/gitlab-mcp/.venv/bin/python",
+      "env": {}
+    },
+    "kapso": {
+      "url": "https://docs.kapso.ai/mcp"
+    },
+    "render": {
+      "headers": {
+        "Authorization": "REEMPLAZAR"
+      },
+      "url": "https://mcp.render.com/mcp"
+    },
+    "supabase": {
+      "url": "https://mcp.supabase.com/mcp?project_ref=eyiwdvslzsobhecggssg"
+    }
+  }
+}
