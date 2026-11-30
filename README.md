@@ -10,8 +10,9 @@ El repo tiene que quedar **privado**. Incluye el email de trabajo, instrucciones
 | `git/` | `~/.gitconfig` y `~/.config/git/ignore` |
 | `gh/` | `~/.config/gh/config.yml` |
 | `agents/` | `~/.agents/skills` y `~/.agents/.skill-lock.json` |
-| `claude/` | archivos y carpetas sueltas dentro de `~/.claude` |
-| `cursor/` | `cli-config.json`, `rules/`, `agents/` y skills propios |
+| `claude/` | archivos sueltos dentro de `~/.claude`. `skills` apunta a `agents/skills` |
+| `cursor/` | `cli-config.json`, `rules/`, `agents/`. `skills` apunta a `agents/skills` |
+| `codex/` | cada skill de `agents/skills` al lado de `~/.codex/skills/.system` |
 | `grok/` | `~/.grok/config.toml` y `trusted_folders.toml` |
 
 ## Instalar
@@ -39,9 +40,21 @@ Si el destino tiene `.env` o `node_modules`, `--adopt` los mueve adentro del rep
 - Cada carpeta declara sus propios symlinks y tambien se puede correr sola.
 - Para sumar una config: carpeta nueva con su `install.sh`. La raiz no se toca.
 
-Los skills de `~/.agents/skills` que Claude ya tiene como symlink se recrean desde `claude/agent-skill-links.txt`. No se copian dos veces.
+## Skills
 
-Los skills que Cursor comparte con Claude salen de `claude/skills`. `cursor/skill-links.txt` lista los nombres y `cursor/install.sh` crea el symlink. Editar `~/.cursor/skills/<nombre>` edita la copia de Claude.
+Hay una sola carpeta: `~/.agents/skills`. Es el repo (`agents/skills`). Claude, Cursor y Grok leen esa carpeta. Una skill nueva es un directorio con `SKILL.md` ahi adentro. No hay lista de nombres ni copia por agente.
+
+```bash
+mkdir -p ~/.agents/skills/mi-skill
+# escribir SKILL.md
+cd ~/proyects/dotfiles && git add agents/skills/mi-skill && git commit && git push
+```
+
+En la otra maquina, `git pull` alcanza para Claude, Cursor y Grok.
+
+Codex no puede usar la carpeta entera: `~/.codex/skills/.system` es de Codex. `codex/install.sh` symlinkea cada skill al lado de `.system`. Despues de agregar una, correr `./install.sh` para que Codex la vea.
+
+`agents/skills/synced` no se versiona. Claude guarda ahi los plugins. El install lo apunta a `~/.local/share/claude-skills-synced`.
 
 ## Que no entra
 
@@ -49,12 +62,12 @@ Los skills que Cursor comparte con Claude salen de `claude/skills`. `cursor/skil
 - `.env` de los skills de Kapso (`automate-whatsapp`, `integrate-whatsapp`).
 - Estado de runtime: sesiones, logs, caches, sqlite de Engram, binario de Grok.
 - Hooks que Orca reescribe (`~/.grok/hooks`, `~/.codex/hooks.json`, `~/.cursor/hooks.json`).
-- `~/.claude/skills/synced` y `~/.cursor/skills-cursor`: los instala cada herramienta.
+- `~/.cursor/skills-cursor`: lo instala Cursor.
 - Directorios de agentes que no se usan. La seleccion salio de lo que esta activo: bash, git, gh, Claude Code, Cursor, Grok y `~/.agents`.
 
 ## Claude
 
-`~/.claude` no se symlinkea entero. Entran instrucciones (`CLAUDE.md`), `settings.json`, keybindings, agents, commands, tema, MCP, sonidos y los skills propios.
+`~/.claude` no se symlinkea entero. Entran instrucciones (`CLAUDE.md`), `settings.json`, keybindings, agents, commands, tema, MCP y sonidos. `~/.claude/skills` apunta a `~/.agents/skills`.
 
 `settings.local.json` no se versiona.
 
@@ -62,4 +75,4 @@ Los skills que Cursor comparte con Claude salen de `claude/skills`. `cursor/skil
 
 `~/.cursor/mcp.json` se deja como esta en esta maquina. Para una maquina nueva, partir de `cursor/mcp.example.json` y completar el header de Render ahi, fuera del repo.
 
-Cursor no tiene skills propios. Los 22 que usa viven en `claude/skills`.
+`~/.cursor/skills` apunta a `~/.agents/skills`.

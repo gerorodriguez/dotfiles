@@ -7,3 +7,4 @@ node_modules/
 auth.json
 .credentials.json
 hosts.yml
+agents/skills/synced
